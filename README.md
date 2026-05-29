@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎯 Dev-Event-challenge
 
-## Getting Started
+A modern, interactive web application for discovering developer events like hackathons, meetups, and conferences. Built with Next.js and featuring a unique animated light ray background.
 
-First, run the development server:
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Live_App-black?logo=vercel)](https://dev-event-challenge.vercel.app)
+![Next.js Version](https://img.shields.io/badge/Next.js-16.1.6-black?logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.x-38B2AC?logo=tailwind-css)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Live Demo
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Check out the live app: **[dev-event-challenge.vercel.app](https://dev-event-challenge.vercel.app)**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📖 About
 
-## Learn More
+Dev-Event-challenge is your central hub for tech events. It displays a curated list of upcoming developer conferences, hackathons, and meetups in a clean, card-based layout. The app tracks user interactions with PostHog analytics and includes a striking animated WebGL light rays background.
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Event Discovery**: Browse a list of developer events with details like location, date, and time[reference:0]
+- **Interactive UI**: Click on event cards to get more info, with built-in analytics tracking[reference:1]
+- **Navigation Bar**: Easy access to Home, Events, and Create Event sections with analytics tracking[reference:2]
+- **Custom WebGL Background**: An animated "LightRays" effect that responds to mouse movement, customizable via props[reference:3]
+- **Analytics**: Integrated with PostHog to track user interactions (event card clicks, navigation clicks)[reference:4][reference:5]
+- **Responsive Design**: Built with Tailwind CSS for a great experience on all devices.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠️ Tech Stack
 
-## Deploy on Vercel
+- **Framework**: [Next.js 16.1.6](https://nextjs.org/) with App Router
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS 4.x](https://tailwindcss.com/), [class-variance-authority](https://cva.style/), [tailwind-merge](https://github.com/dcastil/tailwind-merge)
+- **UI Components**: [Radix UI](https://www.radix-ui.com/) primitives, [Lucide React](https://lucide.dev/) icons
+- **3D Graphics**: [OGL](https://github.com/oframe/ogl) (WebGL library for the LightRays component)
+- **Database**: [MongoDB](https://www.mongodb.com/) (via `mongodb` driver)
+- **Analytics**: [PostHog](https://posthog.com/) (for product analytics)
+- **Deployment**: [Vercel](https://vercel.com/)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📦 Getting Started
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Prerequisites
+
+- Node.js (18.x or later)
+- pnpm, npm, or yarn
+
+### Images
+<img width="1889" height="939" alt="Screenshot 2026-05-29 225831" src="https://github.com/user-attachments/assets/ec098cfb-e712-4504-bbc7-d942fbac02d3" />
+
